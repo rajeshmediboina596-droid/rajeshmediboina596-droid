@@ -32,22 +32,9 @@
 
 ## 🐧 Developer Life
 
-```c
-#include <stdio.h>
-
-int main(void) {
-    const char *fuel[]  = {"music", "sci-fi", "games"};
-    const char *status  = "overthinking";
-    int bugs_created    = 1337;
-    int bugs_fixed      = bugs_created;  // eventually
-
-    printf("Fuel: %s, %s, %s\n", fuel[0], fuel[1], fuel[2]);
-    printf("Status: %s\n", status);
-    printf("Bugs fixed: %d/%d (learned something from each)\n",
-           bugs_fixed, bugs_created);
-    return 0;  // never exits, always learning
-}
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Debugging+since+day+one+%F0%9F%90%9B;Reading+kernel+source+for+fun+%F0%9F%90%A7;Turning+bugs+into+lessons" alt="Typing animation" />
+</p>
 
 🎧 Music on all day · 🎬 Sci-fi & thrillers · 🎮 Gamer in my free time
 *Part-time bug creator, full-time bug fixer.* 🐛
