@@ -32,7 +32,7 @@
 
 ## 😂 Developer Life
 <p align="center">
-  <img src="https://media.giphy.com/media/PASTE_GIF_ID_HERE/giphy.gif" width="320" alt="Coding GIF" />
+  <img src="dev-life.gif" width="320" alt="Developer life" />
 </p>
 
 🎧 Music on all day · 🎬 Sci-fi & thrillers · 🎮 Gamer in my free time
