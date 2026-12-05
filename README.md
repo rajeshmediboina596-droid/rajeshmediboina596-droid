@@ -32,12 +32,12 @@
 
 ## 😂 Developer Life
 <p align="center">
-  <img src="dev-life.gif" width="320" alt="Developer life" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Debugging+since+day+one+%F0%9F%90%9B;Reading+kernel+source+for+fun+%F0%9F%90%A7;Turning+bugs+into+lessons" alt="Typing animation" />
 </p>
 
-🎧 Music on all day · 🎬 Sci-fi & thrillers · 🎮 Gamer in my free time
-*Part-time bug creator, full-time bug fixer.* 🐛
-
----
+<p align="center">
+  🎧 Music on all day · 🎬 Sci-fi & thrillers · 🎮 Gamer in my free time<br>
+  <i>Part-time bug creator, full-time bug fixer.</i> 🐛
+</p>
 
 <p align="center"><i>Gamer by night 🎮 · Developer by day 💻 · Debugger 24/7 🐛</i></p>
