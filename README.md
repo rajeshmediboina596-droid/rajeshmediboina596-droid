@@ -33,7 +33,7 @@
 ## 🐧 Developer Life
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Debugging+since+day+one+%F0%9F%90%9B;Reading+kernel+source+for+fun+%F0%9F%90%A7;Turning+bugs+into+lessons" alt="Typing animation" />
+  <img src="assets/dev-life.gif" width="400" alt="Developer life" />
 </p>
 
 🎧 Music on all day · 🎬 Sci-fi & thrillers · 🎮 Gamer in my free time
