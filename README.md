@@ -31,11 +31,7 @@
 **AI-assisted workflow:** Claude Code · GitHub Copilot · OpenAI Codex · Ollama (local LLMs)
 
 ## 😂 Developer Life
-
-
-  <img width="512" height="512" alt="CodingLockedInGIFbyButterbaby" src="https://github.com/user-attachments/assets/68cc1b6e-54d5-48ca-80da-382c41732cfe" />
-
-
+<img width="320" height="180" alt="ProgrammerCodingGIF" src="https://github.com/user-attachments/assets/91d79418-4ed3-48ce-8058-995a300d9c1e" />
 
 <p align="center">
   🎧 Music on all day · 🎬 Sci-fi & thrillers · 🎮 Gamer in my free time<br>
