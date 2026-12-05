@@ -31,9 +31,9 @@
 **AI-assisted workflow:** Claude Code · GitHub Copilot · OpenAI Codex · Ollama (local LLMs)
 
 ## 😂 Developer Life
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Debugging+since+day+one+%F0%9F%90%9B;Reading+kernel+source+for+fun+%F0%9F%90%A7;Turning+bugs+into+lessons" alt="Typing animation" />
-</p>
+
+          <img width="512" height="512" alt="CodingLockedInGIFbyButterbaby (2)" src="https://github.com/user-attachments/assets/2ebbcbe8-64c7-48d9-aaec-3d71b3afb863" />
+
 
 <p align="center">
   🎧 Music on all day · 🎬 Sci-fi & thrillers · 🎮 Gamer in my free time<br>
