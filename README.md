@@ -30,10 +30,24 @@
 
 **AI-assisted workflow:** Claude Code · GitHub Copilot · OpenAI Codex · Ollama (local LLMs)
 
-## 😂 Developer Life
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="Coding GIF" />
-</p>
+## 🐧 Developer Life
+
+```c
+#include <stdio.h>
+
+int main(void) {
+    const char *fuel[]  = {"music", "sci-fi", "games"};
+    const char *status  = "overthinking";
+    int bugs_created    = 1337;
+    int bugs_fixed      = bugs_created;  // eventually
+
+    printf("Fuel: %s, %s, %s\n", fuel[0], fuel[1], fuel[2]);
+    printf("Status: %s\n", status);
+    printf("Bugs fixed: %d/%d (learned something from each)\n",
+           bugs_fixed, bugs_created);
+    return 0;  // never exits, always learning
+}
+```
 
 🎧 Music on all day · 🎬 Sci-fi & thrillers · 🎮 Gamer in my free time
 *Part-time bug creator, full-time bug fixer.* 🐛
